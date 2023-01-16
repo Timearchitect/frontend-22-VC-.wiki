@@ -11,7 +11,7 @@ color variable:
 - ![#655005](https://placehold.co/15x15/655005/655005.png) `#655005` **--dark-color**
 
 *** 
-##responsive design
+## Responsive design
 
 @media screen and (max-width: 900){
 /*mobile*/
