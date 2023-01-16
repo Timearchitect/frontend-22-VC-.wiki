@@ -1,0 +1,1 @@
+© copyright gritacademy 2023
