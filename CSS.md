@@ -1,4 +1,4 @@
-# Darkmode
+## Darkmode
 
 supports chrome& edge & Firefox
  
@@ -10,7 +10,8 @@ color variable:
 - ![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `#c5f015` **--alt-color**
 - ![#655005](https://placehold.co/15x15/655005/655005.png) `#655005` **--dark-color**
 
-***
+*** 
+##responsive design
 
 @media screen and (max-width: 900){
 /*mobile*/
