@@ -30,3 +30,4 @@ function sanitizeHtml(input) {
 }
 
 ```
+![feature på anti autoplay](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/mohammed%20anti%20autoplay.gif)
