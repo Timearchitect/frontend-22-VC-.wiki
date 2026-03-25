@@ -6,8 +6,11 @@ för att implementera saker gå till docs mappen:
 
 ## Strukturen i firebase för ett meddelande:
 <img width="945" height="687" alt="image" src="https://github.com/user-attachments/assets/76d1eb4d-b64e-4b12-ac87-88b50ec2b84b" />
+---
 
-i docs/script.js
+i docs/script.js rad 147:
+Där pushar den in ett meddelande på firebase:
+
 <img width="1030" height="809" alt="image" src="https://github.com/user-attachments/assets/2ac63974-f8f9-4b9d-81ba-9d8db0738580" />
 
 
