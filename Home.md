@@ -1,4 +1,7 @@
 Welcome to the frontend-22-VC- wiki!
+för att implementera saker gå till docs mappen:
+ändra [script.js](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js)script.js & [index.html](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js)
+
 ![grit](https#://gritacademy.se/wp-content/uploads/2021/05/Grit-Academy-logo.png)
 # Ämnen
 ## HTML
