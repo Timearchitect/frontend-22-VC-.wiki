@@ -6,6 +6,7 @@ Elin - css feature
 
 
 * [Mohammed](https://github.com/mohammed-alpha91) (sanitze script taggs and autoplay)
+[pullrequest](https://github.com/Timearchitect/frontend-22-VC-/pull/56)
 ```js
 
 function sanitizeHtml(input) {
