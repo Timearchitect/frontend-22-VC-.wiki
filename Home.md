@@ -1,6 +1,13 @@
 Welcome to the frontend-22-VC- wiki!
 för att implementera saker gå till docs mappen:
-ändra [script.js](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js)script.js & [index.html](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js)
+ändra [script.js](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js) script.js & [index.html](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js)
+<img width="340" height="335" alt="image" src="https://github.com/user-attachments/assets/e98139eb-c1f9-4ca9-a60e-d5de53bfa1eb" />
+
+
+## Strukturen i firebase för ett meddelande:
+<img width="945" height="687" alt="image" src="https://github.com/user-attachments/assets/76d1eb4d-b64e-4b12-ac87-88b50ec2b84b" />
+
+
 
 ![grit](https#://gritacademy.se/wp-content/uploads/2021/05/Grit-Academy-logo.png)
 # Ämnen
