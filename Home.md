@@ -17,30 +17,3 @@ Där pushar den in ett meddelande på firebase:
 Alla meddelande är <p> taggar och har id samma som firebase id
 <img width="1279" height="526" alt="image" src="https://github.com/user-attachments/assets/288c840f-64cd-4751-b5a0-c989ad0588e4" />
 
-![grit](https#://gritacademy.se/wp-content/uploads/2021/05/Grit-Academy-logo.png)
-# Ämnen
-## HTML
-### subsubrubrik
-## CSS
-## JAVASCRIPT
-## JAVASCRIPT
-## JAVASCRIPT
-## JAVASCRIPT
-
-lista
-- html
-- css
-- js
-
-1. 1
-1. 2
-1. 3
-
----
-___
-
-
-| Syntax      | Description |
-| ----------- | ----------- |
-| Header      | Title |
-| List        | Here's a list! <ul><li>Item one.</li><li>Item two.</li></ul> |
