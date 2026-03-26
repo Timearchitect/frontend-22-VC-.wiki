@@ -17,3 +17,5 @@ Där pushar den in ett meddelande på firebase:
 Alla meddelande är <p> taggar och har id samma som firebase id
 <img width="1279" height="526" alt="image" src="https://github.com/user-attachments/assets/288c840f-64cd-4751-b5a0-c989ad0588e4" />
 
+<img width="1863" height="1042" alt="image" src="https://github.com/user-attachments/assets/83b9dd07-ef3a-4829-9f87-bded8e3d6215" />
+<img width="363" height="65" alt="image" src="https://github.com/user-attachments/assets/7530965d-1e68-48d6-9a8e-bf1a28f228b5" />
