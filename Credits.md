@@ -6,7 +6,7 @@ Elin - css feature
 
 ## Mohammed
 * [Mohammed](https://github.com/mohammed-alpha91) (sanitize script taggs and autoplay)
-[pullrequest #56](https://github.com/Timearchitect/frontend-22-VC-/pull/56)
+[ Pullrequest #56](https://github.com/Timearchitect/frontend-22-VC-/pull/56)
 ```js
 
 function sanitizeHtml(input) {
@@ -63,7 +63,7 @@ const deleteSound = new Audio("./pop.mp3");
 ---
 ## Bianca
 
-* Bianca [Pullrequest #64](https://github.com/Timearchitect/frontend-22-VC-/pull/64)
+* [Bianca](https://github.com/Ladybianca) [Pullrequest #64](https://github.com/Timearchitect/frontend-22-VC-/pull/64)
 
 Man kan välja bakgrundsfärg på headern åt vänser & den ändras live för alla, den sätter in färgkoden i firebase.
 I json under **settings -> background**.
