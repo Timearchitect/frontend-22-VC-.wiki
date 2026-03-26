@@ -58,8 +58,9 @@ const deleteSound = new Audio("./pop.mp3");
 
 * [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
-effect på meddelande när man skapar den:
-![popup effect](https://github.com/user-attachments/assets/3eb3c53c-a521-4bf1-ac28-435b8d8360a8)
+Effect på meddelande när man skapar den:
+
+<img width="300" height="300" alt="image" src="https://github.com/user-attachments/assets/3eb3c53c-a521-4bf1-ac28-435b8d8360a8"/>
 
 
 + CSS på headern:
