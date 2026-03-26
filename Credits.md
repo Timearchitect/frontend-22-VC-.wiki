@@ -66,7 +66,7 @@ const deleteSound = new Audio("./pop.mp3");
 * Bianca [Pullrequest #64](https://github.com/Timearchitect/frontend-22-VC-/pull/64)
 
 Man kan välja bakgrundsfärg på headern åt vänser & den ändras live för alla, den sätter in färgkoden i firebase.
-I json under **settings**.
+I json under **settings -> background**.
 i [docs/script.js](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/script.js) rad 575:
 
 ```js
@@ -92,14 +92,11 @@ colorPicker.addEventListener('input',(e)=>{
   saveBackground(color);
 });
 
-
 window.onload = ()=> {
   loadBackground();
 }
 ```
 <img width="768" height="289" alt="image" src="https://github.com/user-attachments/assets/f2fbfc6e-7257-4066-8493-1f403572d7e2" />
-
-
 
 ![färgtema](https://github.com/user-attachments/assets/6217eb07-32d5-48b6-ab8b-482375ff74ee)
 
