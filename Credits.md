@@ -65,9 +65,9 @@ Effect på meddelande när man skapar den:
 
 + CSS på headern:
 
-<img width="1700" height="80" alt="image" src="https://github.com/user-attachments/assets/fb4e9144-bbb2-432f-9a77-0cd300ff472b" />
+<img width="1700" height="60" alt="image" src="https://github.com/user-attachments/assets/fb4e9144-bbb2-432f-9a77-0cd300ff472b" />
 **vs**
-<img width="1700" height="80" alt="image" src="https://github.com/user-attachments/assets/40114524-3344-496d-916d-6a9d474c1d21" />
+<img width="1700" height="60" alt="image" src="https://github.com/user-attachments/assets/40114524-3344-496d-916d-6a9d474c1d21" />
 
 
 
