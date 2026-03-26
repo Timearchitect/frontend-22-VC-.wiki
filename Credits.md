@@ -38,7 +38,7 @@ När man skickar in audio/videoplayer så tar den bort autoplay.
 Pop sound on delete messages:
 [audiofile](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/pop.mp3)
 
-````js
+```js
 
 const deleteSound = new Audio("./pop.mp3");
 
@@ -52,7 +52,8 @@ const deleteSound = new Audio("./pop.mp3");
   }
 ```
 
-* David 
+* David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
-* David
+* David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
+
 
