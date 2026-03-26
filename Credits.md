@@ -35,9 +35,9 @@ När man skickar in audio/videoplayer så tar den bort autoplay.
 
 ![feature på anti autoplay](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/mohammed%20anti%20autoplay.gif)
 ---
-* [Mohammed](https://github.com/mohammed-alpha91) (pop sound on delete message)[pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/61)
+* [Mohammed](https://github.com/mohammed-alpha91) (pop sound on delete message) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/61)
 
-Pop sound on delete messages:
+Pop sound on delete messages: 
 [audiofile](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/pop.mp3)
 
 ```js
@@ -58,7 +58,23 @@ const deleteSound = new Audio("./pop.mp3");
 
 * [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
+effect på meddelande när man skapar den:
+![popup effect](https://github.com/user-attachments/assets/3eb3c53c-a521-4bf1-ac28-435b8d8360a8)
+
+
++ CSS på headern:
+
+<img width="1919" height="129" alt="image" src="https://github.com/user-attachments/assets/fb4e9144-bbb2-432f-9a77-0cd300ff472b" />
+**vs**
+
+
+
 * [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
+
+Converted the emoji textfield into a modal for messaging. Removed the message promt. 
+
+![modal](https://github.com/user-attachments/assets/68883191-0f8e-413a-ac61-84d20d5d52ad)
+
 
 ---
 ## Bianca
