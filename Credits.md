@@ -30,7 +30,9 @@ function sanitizeHtml(input) {
 }
 
 ```
+
 När man skickar in audio/videoplayer så tar den bort autoplay.
+
 ![feature på anti autoplay](https://github.com/Timearchitect/frontend-22-VC-/blob/main/docs/mohammed%20anti%20autoplay.gif)
 ---
 * [Mohammed](https://github.com/mohammed-alpha91) (pop sound on delete message)[pullrequest](https://github.com/Timearchitect/frontend-22-VC-/pull/61)
