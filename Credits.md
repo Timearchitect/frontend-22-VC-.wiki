@@ -53,11 +53,16 @@ const deleteSound = new Audio("./pop.mp3");
        remove(ref(db, bubble.id));
   }
 ```
-
+---
 ## David
 
 * David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
 * David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
+
+---
+## Bianca
+
+* Bianca [Pullrequest #64](https://github.com/Timearchitect/frontend-22-VC-/pull/64)
 
 
