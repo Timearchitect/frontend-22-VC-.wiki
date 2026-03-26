@@ -56,9 +56,9 @@ const deleteSound = new Audio("./pop.mp3");
 ---
 ## David
 
-* David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
+* [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
-* David [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
+* [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
 ---
 ## Bianca
