@@ -17,9 +17,6 @@ Där pushar den in ett meddelande på firebase:
 Alla meddelande är <p> taggar och har id samma som firebase id
 <img width="1279" height="526" alt="image" src="https://github.com/user-attachments/assets/288c840f-64cd-4751-b5a0-c989ad0588e4" />
 
----
-## Elin
 
-* [Elin](https://github.com/ElinmK/)[Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
 
 
