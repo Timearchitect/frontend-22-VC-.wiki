@@ -129,8 +129,8 @@ Google translate:
 
 rad 145:
 
-````js
-  <script type="text/javascript">
+```html
+<script type="text/javascript">
 function googleTranslateElementInit() {
   new google.translate.TranslateElement({
     pageLanguage: 'sv', 
