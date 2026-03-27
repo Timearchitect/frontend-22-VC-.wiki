@@ -145,4 +145,6 @@ function googleTranslateElementInit() {
 ---
 ## Elin
 
-* [Elin](https://github.com/ElinmK/)[Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
+* [Elin](https://github.com/ElinmK/) [Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
+
+Text limit 
