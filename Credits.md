@@ -141,3 +141,8 @@ function googleTranslateElementInit() {
 
 <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 ```
+
+---
+## Elin
+
+* [Elin](https://github.com/ElinmK/)[Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
