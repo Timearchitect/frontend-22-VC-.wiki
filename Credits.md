@@ -118,3 +118,26 @@ window.onload = ()=> {
 
 ![färgtema](https://github.com/user-attachments/assets/6217eb07-32d5-48b6-ab8b-482375ff74ee)
 
+---
+## Daniel
+
+* [Daniel](https://github.com/adlounid) [Pullrequest #66](https://github.com/Timearchitect/frontend-22-VC-/pull/66) 
+
+Google translate:
+
+<img width="424" height="116" alt="image" src="https://github.com/user-attachments/assets/55fa74cc-ac06-4cca-a440-05e0a6b8e841" />
+
+rad 145:
+
+````js
+  <script type="text/javascript">
+function googleTranslateElementInit() {
+  new google.translate.TranslateElement({
+    pageLanguage: 'sv', 
+    layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+  }, 'google_translate_element');
+}
+</script>
+
+<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+```
