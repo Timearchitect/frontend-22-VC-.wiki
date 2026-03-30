@@ -149,6 +149,9 @@ function googleTranslateElementInit() {
 
 Text limit 
 
+![limit](https://github.com/user-attachments/assets/5bed46ed-8167-408c-ac6a-370eb9baa1ad)
+
+
 ---
 
 ## Jenny
@@ -157,4 +160,5 @@ Text limit
 
 Edit message function with pen icon
 
+![edit text](https://github.com/user-attachments/assets/f1c04cb1-74cf-425b-9642-92b9980cef5d)
 
