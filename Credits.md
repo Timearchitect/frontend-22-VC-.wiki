@@ -4,7 +4,7 @@ Elin - css feature
 
 # FE25:
 
-## Mohammed
+## Mohammed A
 * [Mohammed](https://github.com/mohammed-alpha91) (sanitize script taggs and autoplay)
 [ Pullrequest #56](https://github.com/Timearchitect/frontend-22-VC-/pull/56)
 ```js
@@ -54,7 +54,7 @@ const deleteSound = new Audio("./pop.mp3");
   }
 ```
 ---
-## David
+## David B
 
 * [David](https://github.com/Davve420) [Pullrequest #61](https://github.com/Timearchitect/frontend-22-VC-/pull/63)
 
@@ -79,7 +79,7 @@ Converted the emoji textfield into a modal for messaging. Removed the message pr
 
 
 ---
-## Bianca
+## Bianca A
 
 * [Bianca](https://github.com/Ladybianca) [Pullrequest #64](https://github.com/Timearchitect/frontend-22-VC-/pull/64)
 
@@ -143,7 +143,7 @@ function googleTranslateElementInit() {
 ```
 
 ---
-## Elin
+## Elin K
 
 * [Elin](https://github.com/ElinmK/) [Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
 
@@ -154,7 +154,7 @@ Text limit
 
 ---
 
-## Jenny
+## Jenny H
 
 * [Jenny](https://github.com/jenhangso)  [Pullrequest #69](https://github.com/Timearchitect/frontend-22-VC-/pull/69)
 
@@ -164,7 +164,7 @@ Edit message function with pen icon
 
 ---
 
-## Anwer
+## Anwer S
 
 * [Anwer](https://github.com/Anwer148) [Pullrequest #70](https://github.com/Timearchitect/frontend-22-VC-/pull/70)
 
