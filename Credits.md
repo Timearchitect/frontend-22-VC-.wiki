@@ -162,3 +162,41 @@ Edit message function with pen icon
 
 ![edit text](https://github.com/user-attachments/assets/f1c04cb1-74cf-425b-9642-92b9980cef5d)
 
+---
+
+## Anwer
+
+* Anwer
+
+```js
+/**
+ Automatisk rensning efter 5 minuter
+ */
+function cleanupOldMessages() {
+  const secondsToLive = 600; 
+  const expirationMs = secondsToLive * 1000;
+  const now = Date.now();
+
+  get(ref(db, "/")).then((snapshot) => {
+    if (snapshot.exists()) {
+      snapshot.forEach((childSnapshot) => {
+        const data = childSnapshot.val();
+        const key = childSnapshot.key;
+
+        if (key === "settings") return;
+
+        const createdAt = new Date(data.dateOfCretion).getTime();
+
+        if (!isNaN(createdAt) && (now - createdAt) > expirationMs) {
+          console.log(`Rensar meddelande efter 10 minuter: ${key}`);
+          remove(ref(db, `/${key}`));
+        }
+      });
+    }
+  }).catch((err) => console.error("Rensningsfel:", err));
+}
+
+cleanupOldMessages();
+
+setInterval(cleanupOldMessages, 60000); // check varje minut
+```
