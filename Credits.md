@@ -166,7 +166,7 @@ Edit message function with pen icon
 
 ## Anwer
 
-* Anwer
+* [Anwer](https://github.com/Anwer148) [Pullrequest #70](https://github.com/Timearchitect/frontend-22-VC-/pull/70)
 
 ```js
 /**
