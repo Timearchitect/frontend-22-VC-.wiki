@@ -148,3 +148,13 @@ function googleTranslateElementInit() {
 * [Elin](https://github.com/ElinmK/) [Pullrequest #67](https://github.com/Timearchitect/frontend-22-VC-/pull/67)
 
 Text limit 
+
+---
+
+## Jenny
+
+* [Jenny](https://github.com/jenhangso)  [Pullrequest #69](https://github.com/Timearchitect/frontend-22-VC-/pull/69)
+
+Edit message function with pen icon
+
+
