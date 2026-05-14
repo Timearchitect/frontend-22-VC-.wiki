@@ -200,3 +200,5 @@ cleanupOldMessages();
 
 setInterval(cleanupOldMessages, 60000); // check varje minut
 ```
+
+## Abdel https://github.com/abdelsalem-max
